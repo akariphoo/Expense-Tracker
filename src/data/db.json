@@ -1,0 +1,14 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "name": "Moisture",
+      "amount": -30000
+    },
+    {
+      "id": "9bf4faaa-d495-4a3e-87e0-20da07139d1a",
+      "name": "Salary",
+      "amount": 2000000
+    }
+  ]
+}
